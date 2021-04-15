@@ -1,0 +1,37 @@
+# *lsa*BGC Suite Overview
+
+lsaBGC consists of several individual programs which provide a broad suite of functions for comparative analysis of 
+biosynthetic gene clusters across a single focal lineage or taxa (recommended/tested at species or genus levels), to 
+understand the allelic variability observed for BGC genes, and mine for novel SNVs within such genes representative
+of previously unidentified allelic variants.
+
+![](https://github.com/raufs/tmplsa/blob/main/lsaBGC_Overview.png)
+
+## Installation
+
+To learn more about the installation of *lsa*BGC and its dependencies, please take a look at the [Installation](http://example.com) wiki page.
+
+## Background / Introduction
+
+What functionalities does *lsa*BGC offer to users? Learn more about the suite's intended usages and where it should not be used, along with recommendations to other great software for exploring and wrangling comparative analysis of secondary metabolite genetic architectures [Background](http://example.com) wiki page!
+
+## Walk-through / Tutorial - Exploring the Biosynthetic Potential of *Micrococcus luteus*
+
+*Micrococcus luteus* is a common constituent of the skin microbiome and harbors several BGCs across its compact genome. We use the publically available genomes of M. luteus as a small and simple test set to demonstrate the exploratory power of *lsa*BGC. Please have a look at the [Tutorial](http://example.com) wiki page for further details!
+
+## Main Programs
+
+*lsa*BGC comprises of 8 primary programs:
+
+Many of the main programs utilize an object oriented infrastructure for processing and analysis. More information on this infrastructure can be found on the wiki page [OOP Framework](http://example.com).
+
+| Program | Description | Input | Output |
+| ----------------------------------| ----------- | ------------ |------|
+| [lsaBGC-Process.py](http://example.com) | Automatically runs Prokka, AntiSMASH, and OrthoFinder | <ul><li>Genomic assemblies (High Quality / Completed)</li></ul> | <ul><li>AntiSMASH BGC Genbanks</li><li>OrthoFinder Homolog Group vs. Sample Matrix</li><li>Species Tree</li></ul> |
+| [lsaBGC-Cluster.py](http://example.com) |  Takes the comprehensive list of BGCs and clusters using MCL into GCFs | <ul><li>List of all AntiSMASH BGC Genbanks</li><li>OrthoFinder Homolog Group vs. Sample Matrix</li></ul> | <ul><li>Summary of GCFs</li><li>Automated report to inform on best clustering parameter choices (if requested)</li><li>List for each GCF of BGC members</li><ul> |
+| [lsaBGC-Refine.py](http://example.com) | Refines boundaries of BGCs belonging to a single GCF according to user specifications. | <ul><li>AntiSMASH BGC Genbanks for Single GCF</li><li>OrthoFinder Homolog Group vs. Sample Matrix</li><li>Boundary Homolog Group ID #1</li><li>Boundary Homolog Group ID #2</li></ul>| <ul><li>New list of refined AntiSMASH Genbanks for BGCs belonging to GCF</li></ul> |
+| [lsaBGC-Expansion.py](http://example.com) | Constructs HMMs for each homolog group observed in a GCF and finds additional instances in new genomes | <ul><li>AntiSMASH BGC Genbanks for Single GCF</li><li>Genomic assemblies (comprehensive, including draft)</li></ul> | <ul><li>Expanded list of BGCs belonging to GCF</li><li>Expanded OrthoFinder Homolog Group vs Sample Matrix</li></ul>|
+| [lsaBGC-See.py](http://example.com) | For a single GCF, visualizes each BGC across a phylogeny (also, modifies phylogeny if multiple BGCs in GCF per sample) |  <ul><li>AntiSMASH BGC Genbanks for Single GCF</li><li>Species phylogeny (Optional)</li></ul> | <ul><li>Modified species phyogeny to expand samples which feature multiple BGCs for the GCF (if species phylogeny was provided)</li><li>Single-copy-core phylogeny of GCF (if possible and requested)</li><li>Automated visualization of BGC gene architectures across species or BGC phylogeny in PDF format</li><li>Track file for visualization of gene architecture for BGCs in GCF to be input into iTol (for interactive visualization).</li></ul>|
+| [lsaBGC-RelativeDivergance.py](http://example.com) | Determines 𝜷-RT statistic for assessing BGC divergence relative to genome-wide divergence between isolate pairs. | <ul><li>AntiSMASH BGC Genbanks for a single GCF</li><li>Genomic assemblies</li></ul> | <ul><li>Report with the 𝜷-RT statistic showcasing the ratio of the genome-wide similarity to the GCF-specific similarity between pairs of isolates with the GCF. </li></ul>|
+| [lsaBGC-PopGene.py](http://example.com) | Looks at sequence conservation and performs population genetic analyses for each homolog group found in GCF. | <ul><li>AntiSMASH BGC Genbanks for a single GCF</li><li>Expanded OrthoFinder Homolog Group vs Sample Matrix</li></ul> | <ul><li>Report with conservation and population-genetic relevant statistic for each homolog group associated with the GCF.</li><li>Automated visualization of genetic variability present in the lineage for each homolog group in PDF format.</li></ul>|
+| [lsaBGC-MetaNovelty.py](http://example.com) | Looks for base-resolution novelty of genes found in GCF from raw sequencing data directly, allowing for rapid detection without need for culturing. | | | 
