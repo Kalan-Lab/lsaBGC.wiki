@@ -13,7 +13,7 @@ To learn more about the installation of *lsa*BGC and its dependencies, please ta
 
 ## Background / Introduction
 
-What functionalities does *lsa*BGC offer to users? Learn more about the suite's intended usages and where it should not be used, along with recommendations to other great software for exploring and wrangling comparative analysis of secondary metabolite genetic architectures [Background](http://example.com) wiki page!
+What functionalities does *lsa*BGC offer to users? Learn more about the suite's intended usages and where it should not be used, along with recommendations to other great software for exploring and wrangling comparative analysis of secondary metabolite genetic architectures [Background](https://github.com/Kalan-Lab/lsaBGC/wiki/00.-Background) wiki page!
 
 ## Walk-through / Tutorial - Exploring the Biosynthetic Potential of *Micrococcus luteus*
 
