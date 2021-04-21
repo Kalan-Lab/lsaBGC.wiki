@@ -9,7 +9,7 @@ of previously unidentified allelic variants.
 
 ## Installation
 
-To learn more about the installation of *lsa*BGC and its dependencies, please take a look at the [Installation](http://example.com) wiki page.
+To learn more about the installation of *lsa*BGC and its dependencies, please take a look at the [Installation](https://github.com/Kalan-Lab/lsaBGC/wiki/01.-Installation) wiki page.
 
 ## Background / Introduction
 
@@ -17,13 +17,13 @@ What functionalities does *lsa*BGC offer to users? Learn more about the suite's 
 
 ## Walk-through / Tutorial - Exploring the Biosynthetic Potential of *Micrococcus luteus*
 
-*Micrococcus luteus* is a common constituent of the skin microbiome and harbors several BGCs across its compact genome. We use the publically available genomes of M. luteus as a small and simple test set to demonstrate the exploratory power of *lsa*BGC. Please have a look at the [Tutorial](http://example.com) wiki page for further details!
+*Micrococcus luteus* is a common constituent of the skin microbiome and harbors several BGCs across its compact genome. We use the publically available genomes of M. luteus as a small and simple test set to demonstrate the exploratory power of *lsa*BGC. Please have a look at the [Tutorial](https://github.com/Kalan-Lab/lsaBGC/wiki/03.-M.-luteus-Walkthrough-(Tutorial)) wiki page for further details!
 
 ## Main Programs
 
 *lsa*BGC comprises of 8 primary programs:
 
-Many of the main programs utilize an object oriented infrastructure for processing and analysis. More information on this infrastructure can be found on the wiki page [OOP Framework](http://example.com).
+Many of the main programs utilize an object oriented infrastructure for processing and analysis. More information on this infrastructure can be found on the wiki page [OOP Framework](https://github.com/Kalan-Lab/lsaBGC/wiki/02.-The-Object-Oriented-Core-of-lsaBGC).
 
 | Program | Description | Input | Output |
 | ----------------------------------| ----------- | ------------ |------|
