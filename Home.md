@@ -21,7 +21,7 @@ What functionalities does *lsa*BGC offer to users? Learn more about the suite's 
 
 ## Main Programs
 
-*lsa*BGC comprises of 8 primary programs:
+*lsa*BGC comprises of 7 primary programs:
 
 Many of the main programs utilize an object oriented infrastructure for processing and analysis. More information on this infrastructure can be found on the wiki page [OOP Framework](https://github.com/Kalan-Lab/lsaBGC/wiki/02.-The-Object-Oriented-Core-of-lsaBGC).
 
