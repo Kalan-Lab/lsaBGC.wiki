@@ -17,7 +17,7 @@ What functionalities does *lsa*BGC offer to users? Learn more about the suite's 
 
 ## Walk-through / Tutorial - Exploring the Biosynthetic Potential of *Micrococcus luteus*
 
-*Micrococcus luteus* is a common constituent of the skin microbiome and harbors several BGCs across its compact genome. We use the publically available genomes of M. luteus as a small and simple test set to demonstrate the exploratory power of *lsa*BGC. Please have a look at the [Tutorial](https://github.com/Kalan-Lab/lsaBGC/wiki/03.-M.-luteus-Walkthrough-(Tutorial)) wiki page for further details!
+*Micrococcus luteus* is a common constituent of the skin microbiome and harbors several BGCs across its compact genome. We use the publically available genomes of M. luteus as a small and simple test set to demonstrate the exploratory power of *lsa*BGC. Please have a look at the [Tutorial](https://github.com/Kalan-Lab/lsaBGC/wiki/03.-Basic-Tutorial-and-Walkthrough-for-M.-luteus-(from-Salamzade-and-Kalan-2021)) wiki page for further details!
 
 ## Main Programs
 
