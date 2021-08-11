@@ -35,10 +35,12 @@ Many of the main programs utilize an object oriented infrastructure for processi
 | [lsaBGC-PopGene.py](https://github.com/Kalan-Lab/lsaBGC/wiki/10.-Population-Genetics-Analysis-of-Genes-Found-in-a-GCF) | Looks at sequence conservation and performs population genetic analyses for each homolog group found in GCF. | <ul><li>AntiSMASH BGC Genbanks for a single GCF</li><li>Expanded OrthoFinder Homolog Group vs Sample Matrix</li></ul> | <ul><li>Report with conservation and population-genetic relevant statistic for each homolog group associated with the GCF.</li><li>Automated visualization of genetic variability present in the lineage for each homolog group in PDF format.</li></ul>|
 | [lsaBGC-DiscoVary.py](https://github.com/Kalan-Lab/lsaBGC/wiki/11.-Discovering-Novel-Variations-in-GCF-Genes-from-Raw-Sequencing-Reads) | Looks for base-resolution novelty of genes found in GCF from raw sequencing data directly, allowing for rapid detection without need for culturing. | | | 
 
-Also provided are three important workflow programs, lsaBGC-AutoProcess.py, lsaBGC-AutoExpansion.py, and lsaBGC-AutoAnalyze.py, which simplify the generation of inputs necessary for the lsaBGC framework and the automatic processing of each GCF post-clustering through standard analyses, respectively:
+Also provided are three important workflow programs, lsaBGC-AutoProcess.py, lsaBGC-AutoExpansion.py, and lsaBGC-AutoAnalyze.py, which simplify the generation of inputs necessary for the lsaBGC framework and allow for the automatic processing of each GCF post-clustering through standard analyses:
 
 | Program | Description | Input | Output |
 | ----------------------------------| ----------- | ------------ |------|
 | [lsaBGC-AutoProcess.py](https://github.com/Kalan-Lab/lsaBGC/wiki/04.-Generating-Required-Inputs-for-lsaBGC) | Automatically runs Prokka, AntiSMASH, and OrthoFinder | <ul><li>Genomic assemblies (High Quality / Completed)</li></ul> | <ul><li>AntiSMASH BGC Genbanks</li><li>OrthoFinder Homolog Group vs. Sample Matrix</li><li>Species Tree</li></ul> |
 | [lsaBGC-AutoExpansion.py]() | Automatically runs Prokka, AntiSMASH, and OrthoFinder | <ul><li>Genomic assemblies (High Quality / Completed)</li></ul> | <ul><li>AntiSMASH BGC Genbanks</li><li>OrthoFinder Homolog Group vs. Sample Matrix</li><li>Species Tree</li></ul> |
 | [lsaBGC-AutoAnalyze.py]() | Automatically runs lsaBGC-See.py, lsaBGC-PopGene.py, lsaBGC-Divergence.py, and lsaBGC-DiscoVary for each GCF. | <ul><li>Genomic assemblies (High Quality / Completed)</li></ul> | <ul><li>AntiSMASH BGC Genbanks</li><li>OrthoFinder Homolog Group vs. Sample Matrix</li><li>Species Tree</li></ul> |
+
+Future to-do's involve getting these workflows re-written in a DSL framework such as NextFlow.
