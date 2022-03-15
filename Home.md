@@ -17,7 +17,7 @@ What functionalities does *lsa*BGC offer to users? Learn more about the suite's 
 
 ## Tutorial - Exploring the Biosynthetic Potential of the *Corynebacterium kefirresidentii* species complex
 
-We found that the *Corynebacterium kefirresidentii* is a common species complex of the skin microbiome and harbor several BGCs across their compact genome. We use the publicly available genomes from the complex as a small and simple test set to demonstrate the exploratory power of *lsa*BGC. Please have a look at the [Tutorial](https://github.com/Kalan-Lab/lsaBGC/wiki/03.-Basic-Tutorial-and-Walkthrough/) wiki page for further details!
+We found that the *Corynebacterium kefirresidentii* is a common species complex of the skin microbiome and harbor several BGCs across their compact genome. We use the publicly available genomes from the complex as a small and simple test set to demonstrate the exploratory power of *lsa*BGC. Please have a look at the [Tutorial](https://github.com/Kalan-Lab/lsaBGC/wiki/03.-Test-Cases-and-Detailed-Walkthrough) wiki page for further details!
 
 ## Main Programs
 
@@ -41,7 +41,7 @@ Also provided are three workflow/pipeline programs, lsaBGC-AutoProcess.py, lsaBG
 | ----------------------------------| ----------- | ------------ |------|
 | [lsaBGC-AutoProcess.py](https://github.com/Kalan-Lab/lsaBGC/wiki/04.-Generating-Required-Inputs-for-lsaBGC) | Automatically runs Prokka, AntiSMASH, and OrthoFinder | <ul><li>Genomic assemblies</li></ul> | <ul><li>AntiSMASH BGC predictions in Genbank format</li><li>OrthoFinder Homolog Group vs. Sample Matrix</li></ul> |
 | [lsaBGC-AutoExpansion.py](https://github.com/Kalan-Lab/lsaBGC/wiki/08.-High-throughput-Detection-of-New-GCF-Instances-Across-Draft-Genome-Assemblies) | Automatically runs lsaBGC-Expansion for all GCFs and resolves conflicts (e.g. overlapping BGCs for different GCFs) | <ul><li>Directory with BGC listings for each GCF</li><li>Additional genomic assemblies listing (post gene-calling)</li><li>OrthoFinder Homolog Group vs. Sample Matrix</li></ul> | <ul><li>Expanded list of BGCs belonging to GCF</li><li>Expanded OrthoFinder Homolog Group vs Sample Matrix</li></ul>|
-| [lsaBGC-AutoAnalyze.py](https://github.com/Kalan-Lab/lsaBGC/wiki/03.-Basic-Tutorial-and-Walkthrough-for-M.-luteus) | Automatically runs lsaBGC-See.py, lsaBGC-PopGene.py, lsaBGC-Divergence.py, and lsaBGC-DiscoVary for each GCF. | <ul><li>Genomic listing file</li><li>Directory with BGC listings for each GCF</li><li>Additional options</li></ul> | <ul><li>Consolidated reports for lsaBGC-PopGene and lsaBGC-Divergence results</li><li>Visualizations providing overview of lsaBGC analyses</li></ul> |
+| [lsaBGC-AutoAnalyze.py](https://github.com/Kalan-Lab/lsaBGC/wiki/03.-Test-Cases-and-Detailed-Walkthrough) | Automatically runs lsaBGC-See.py, lsaBGC-PopGene.py, lsaBGC-Divergence.py, and lsaBGC-DiscoVary for each GCF. | <ul><li>Genomic listing file</li><li>Directory with BGC listings for each GCF</li><li>Additional options</li></ul> | <ul><li>Consolidated reports for lsaBGC-PopGene and lsaBGC-Divergence results</li><li>Visualizations providing overview of lsaBGC analyses</li></ul> |
 
 Future to-do's involve getting these workflows re-written in a DSL framework such as NextFlow.
 
