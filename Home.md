@@ -15,9 +15,14 @@ To learn more about the installation of *lsa*BGC and its dependencies, please ta
 
 What functionalities does *lsa*BGC offer to users? Learn more about the suite's intended usages and where it should not be used, along with recommendations to other great software for exploring and wrangling comparative analysis of secondary metabolite genetic architectures [Background](https://github.com/Kalan-Lab/lsaBGC/wiki/00.-Background) wiki page!
 
-## Tutorial - Exploring the Biosynthetic Potential of the *Corynebacterium kefirresidentii* species complex
+## 
 
-We found that the *Corynebacterium kefirresidentii* is a common species complex of the skin microbiome and harbor several BGCs across their compact genome. We use the publicly available genomes from the complex as a small and simple test set to demonstrate the exploratory power of *lsa*BGC. Please have a look at the [Tutorial](https://github.com/Kalan-Lab/lsaBGC/wiki/03.-Test-Cases-and-Detailed-Walkthrough) wiki page for further details!
+
+## Detailed Walkthrough and Test Cases
+
+A detailed walkthrough for using the lsaBGC suite as intended can be found on the [third Wiki page](https://github.com/Kalan-Lab/lsaBGC/wiki/03.-Detailed-Walkthrough).
+
+We found that the *Corynebacterium kefirresidentii* is a common species complex of the skin microbiome and harbor several BGCs across their compact genome. We use the publicly available genomes from the complex as a small and simple test set to demonstrate the exploratory power of *lsa*BGC. Please have a look at the [lsaBGC_Ckefir_Testing_Cases Github repo](https://github.com/Kalan-Lab/lsaBGC_Ckefir_Testing_Cases) for further details.
 
 ## Main Programs
 
