@@ -20,7 +20,7 @@ What functionalities does *lsa*BGC offer to users? Learn more about the suite's 
 
 ## Detailed Walkthrough and Test Cases
 
-A detailed walkthrough for using the lsaBGC suite as intended can be found on the [third Wiki page](https://github.com/Kalan-Lab/lsaBGC/wiki/[03.-Detailed-Walkthrough](https://github.com/Kalan-Lab/lsaBGC/wiki/03.-Detailed-Walkthrough)).
+A detailed tutorial for using the *lsa*BGC suite with the latest recommended workflow on [this Wiki page](https://github.com/Kalan-Lab/lsaBGC/wiki/03.-Tutorial:-Exploring-BGCs-in-Cutibacterium). The older workflow and framework used for our study can be found detailed on [this Wiki page](https://github.com/Kalan-Lab/lsaBGC/wiki/15.-Detailed-Walkthrough-Describing-Framework-Used-for-Salamzade-et-al.-2022).
 
 We found that the *Corynebacterium kefirresidentii* is a common species complex of the skin microbiome and harbor several BGCs across their compact genome. We use the publicly available genomes from the complex as a small and simple test set to demonstrate the exploratory power of *lsa*BGC. Please have a look at the [lsaBGC_Ckefir_Testing_Cases Github repo](https://github.com/Kalan-Lab/lsaBGC_Ckefir_Testing_Cases) for further details.
 
