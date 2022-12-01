@@ -5,6 +5,8 @@ biosynthetic gene clusters across a single focal lineage or taxa (recommended/te
 understand the allelic variability observed for BGC genes, and mine for novel SNVs within such genes representative
 of previously unidentified allelic variants.
 
+For a very straightforward introduction we recommend visiting the [lsaBGC-Easy.py wiki page](https://github.com/Kalan-Lab/lsaBGC/wiki/14.-lsaBGC-Easy-Tutorial:-Combining-lsaBGC-with-ncbi-genome-download) first!
+
 ![](https://github.com/Kalan-Lab/lsaBGC/blob/main/docs/images/lsaBGC_Overview.png)
 
 ## Installation
