@@ -5,7 +5,7 @@ biosynthetic gene clusters across a single focal lineage or taxa (recommended/te
 understand the allelic variability observed for BGC genes, and mine for novel SNVs within such genes representative
 of previously unidentified allelic variants.
 
-For a very straightforward introduction we recommend visiting the [lsaBGC-Easy.py wiki page](https://github.com/Kalan-Lab/lsaBGC/wiki/14.-lsaBGC-Easy-Tutorial:-Combining-lsaBGC-with-ncbi-genome-download) first!
+For a very straightforward introduction we recommend visiting the [lsaBGC-Easy.py wiki page](https://github.com/Kalan-Lab/lsaBGC/wiki/14.-lsaBGC-Easy-Tutorial) first!
 
 ![](https://github.com/Kalan-Lab/lsaBGC/blob/main/docs/images/lsaBGC_Overview.png)
 
@@ -22,7 +22,7 @@ What functionalities does *lsa*BGC offer to users? Learn more about the suite's 
 
 ## Detailed Walkthrough and Test Cases
 
-A very quick start to begin using *lsa*BGC can be achieved via [`lsaBGC-Easy.py`](https://github.com/Kalan-Lab/lsaBGC/wiki/14.-lsaBGC-Easy-Tutorial:-Combining-lsaBGC-with-ncbi-genome-download).
+A very quick start to begin using *lsa*BGC can be achieved via [`lsaBGC-Easy.py`](https://github.com/Kalan-Lab/lsaBGC/wiki/14.-lsaBGC-Easy-Tutorial).
 
 A more detailed tutorial for using the *lsa*BGC suite with the latest recommended workflow, please see [this Wiki page](https://github.com/Kalan-Lab/lsaBGC/wiki/03.-Quick-Start-&-In-Depth-Tutorial:-Exploring-BGCs-in-Cutibacterium). The older workflow and framework used for our study can be found detailed on [this Wiki page](https://github.com/Kalan-Lab/lsaBGC/wiki/16.-Detailed-Walkthrough-Describing-Framework-Used-for-Salamzade-et-al.-2022).
 
@@ -49,7 +49,7 @@ Also provided are three workflow/pipeline programs, lsaBGC-Easy.py, lsaBGC-AutoE
 
 | Program | Description | Input | Output |
 | ----------------------------------| ----------- | ------------ |------|
-| [lsaBGC-Easy.py](https://github.com/Kalan-Lab/lsaBGC/wiki/14.-lsaBGC-Easy-Tutorial:-Combining-lsaBGC-with-ncbi-genome-download) | Automatically run an investigation using lsaBGC - made easy! | <ul><li>Species/genus name</li><li></li></ul> | <ul><li>Results from lsaBGC-AutoAnalyze.py</li></ul> |
+| [lsaBGC-Easy.py](https://github.com/Kalan-Lab/lsaBGC/wiki/14.-lsaBGC-Easy-Tutorial) | Automatically run an investigation using lsaBGC - made easy! | <ul><li>Species/genus name</li><li></li></ul> | <ul><li>Results from lsaBGC-AutoAnalyze.py</li></ul> |
 | [lsaBGC-AutoExpansion.py](https://github.com/Kalan-Lab/lsaBGC/wiki/08.-High-throughput-Detection-of-New-GCF-Instances-Across-Draft-Genome-Assemblies) | Automatically runs lsaBGC-Expansion for all GCFs and resolves conflicts (e.g. overlapping BGCs for different GCFs) | <ul><li>Directory with BGC listings for each GCF</li><li>Additional genomic assemblies listing (post gene-calling)</li><li>OrthoFinder Homolog Group vs. Sample Matrix</li></ul> | <ul><li>Expanded list of BGCs belonging to GCF</li><li>Expanded OrthoFinder Homolog Group vs Sample Matrix</li></ul>|
 | [lsaBGC-AutoAnalyze.py](https://github.com/Kalan-Lab/lsaBGC/wiki/12.-The-lsaBGC-AutoAnalyze-Workflow) | Automatically runs lsaBGC-See.py, lsaBGC-PopGene.py, lsaBGC-Divergence.py, and lsaBGC-DiscoVary for each GCF. | <ul><li>Genomic listing file</li><li>Directory with BGC listings for each GCF</li><li>Additional options</li></ul> | <ul><li>Consolidated reports for lsaBGC-PopGene and lsaBGC-Divergence results</li><li>Visualizations providing overview of lsaBGC analyses</li></ul> |
 | [lsaBGC-AutoProcess.py](https://github.com/Kalan-Lab/lsaBGC/wiki/04.-Generating-Required-Inputs-for-lsaBGC) - defunct - lsaBGC-Ready instead! | Automatically runs Prokka, AntiSMASH, and OrthoFinder | <ul><li>Genomic assemblies</li></ul> | <ul><li>AntiSMASH BGC predictions in Genbank format</li><li>OrthoFinder Homolog Group vs. Sample Matrix</li></ul> |
